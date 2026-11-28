@@ -1,5 +1,6 @@
 ---
-title: Gleb Tulukin | Senior DevOps / DevSecOps Engineer | ex-Apple, ex-Cisco
+title: Gleb Tulukin | Senior DevOps Engineer, Cloud & AI Infrastructure | ex-Apple, ex-Cisco
+description: Senior DevOps engineer building Kubernetes and GPU infrastructure for AI systems. Home lab, NVIDIA labs, and open-source work.
 ---
 Senior DevOps Engineer | Cloud & AI Infrastructure. 
 
@@ -10,19 +11,27 @@ Senior DevOps Engineer | Cloud & AI Infrastructure.
 - Kubernetes and cloud-native infrastructure
 - AI infrastructure and agentic systems
 - Python, Ruby, Go, and started with Rust (and like it a lot)
-- Algo Trading (weekend projects)
 
 ## Selected Cloud and AI Infrastructure projects
 - **[ai-home-lab](https://github.com/glebt/ai-home-lab)** - Bare-metal Kubernetes home lab for AI/ML infrastructure experimentation, provisioned with Ansible and fully managed via GitOps.
 - **[NVIDIA Labs](https://github.com/glebt/nvidia_labs)** - Exploring the NVIDIA Accelerated Computing & AI Ecosystem: from CUDA to AI Agents to GPU monitoring. 
 - **[jev-bench](https://github.com/glebt/jev-bench)** - Local playground to evaluate the Jev models from OpenRouter.
 
-## Programming non-infra projects
-- **[Daymark](https://github.com/glebt/daymark)** - Multi-language CLI tool (Ruby, Python, JavaScript, Go, Rust) for event filtering, featuring a Python+Rust hybrid implementation using PyO3 for native performance. Demonstrates FFI/interop and polyglot development with identical test suites across all implementations.
+## Application and programming projects
+- **[Daymark](https://github.com/glebt/daymark)** - the polyglot implementations with identical test suites, and the Python+Rust PyO3 hybrid.
 - **[Red Balloon](https://github.com/glebt/red-balloon)** - an AI-powered Python application for exploring and understanding large photo collections. It uses ExifTool to extract image metadata, FastAPI to serve a searchable photo gallery, and local LLMs to analyze images, generate descriptions, and enable natural-language search.
 
 ## Some weekend experiments
-- **[finviz-mcp-server](https://github.com/glebt/finviz-mcp-server)** - MCP server for FinViz API. A fork with intent to contribute.
+- **[finviz-mcp-server](https://github.com/glebt/finviz-mcp-server)** - MCP server for FinViz API. 
 
 ## Older projects
-[TBD]
+Earlier work, kept for the record. Most of it is no longer maintained.
+
+**GitOps, Terraform and AWS (2019)**
+- **[EKS Workshop](https://github.com/glebt/repo-name)** - A sample Kubernetes service used in the EKS Workshop CI/CD Pipeline module.
+
+**Kubernetes (2017–2018)**
+- **[Kubernetes, the hard way, on AWS](https://github.com/glebt/kubernetes-the-hard-way-aws)** - This is a fork of awesome Kubernetes The Hard Way by Kelsey Hightower and is geared towards using it on AWS. 
+
+**Ruby on Rails (2008 onward)**
+- **[Admiteer](https://github.com/glebt/admiteer)** - a fork of a project for Rails Rumble 2007 to get started with Rails. 
