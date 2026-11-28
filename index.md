@@ -2,7 +2,6 @@
 title: Gleb Tulukin | Senior DevOps / DevSecOps Engineer | ex-Apple, ex-Cisco
 ---
 
-# Gleb Tulukin
 Senior DevOps Engineer | Cloud & AI Infrastructure 
 
 ## Current focus
@@ -14,7 +13,7 @@ Senior DevOps Engineer | Cloud & AI Infrastructure
 
 ## Selected Cloud and AI Infrastructure projects
 - **[ai-home-lab](https://github.com/glebt/ai-home-lab)** - Bare-metal Kubernetes home lab for AI/ML infrastructure experimentation, provisioned with Ansible and fully managed via GitOps.
-- **[NVIDIA Labs](https://github.com/glebt/nvidia_labs]** - Exploring the NVIDIA Accelerated Computing & AI Ecosystem: from CUDA to AI Agents to GPU monitoring. 
+- **[NVIDIA Labs](https://github.com/glebt/nvidia_labs)** - Exploring the NVIDIA Accelerated Computing & AI Ecosystem: from CUDA to AI Agents to GPU monitoring. 
 - **[jev-bench](https://github.com/glebt/jev-bench)** - Local playground to evaluate the Jev models from OpenRouter.
 
 ## Programming non-infra projects
