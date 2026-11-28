@@ -1,8 +1,9 @@
 ---
 title: Gleb Tulukin | Senior DevOps / DevSecOps Engineer | ex-Apple, ex-Cisco
 ---
+Senior DevOps Engineer | Cloud & AI Infrastructure. 
 
-Senior DevOps Engineer | Cloud & AI Infrastructure 
+[My LinkedIn profile](https://linkedin.com/in/gleb-tulukin)
 
 ## Current focus
 - DevOps and DevSecOps
@@ -23,7 +24,5 @@ Senior DevOps Engineer | Cloud & AI Infrastructure
 ## Some weekend experiments
 - **[finviz-mcp-server](https://github.com/glebt/finviz-mcp-server)** - MCP server for FinViz API. A fork with intent to contribute.
 
-## Links
-- [GitHub](https://github.com/glebt)
-- [LinkedIn](https://linkedin.com/in/gleb-tulukin)
-
+## Older projects
+[TBD]
