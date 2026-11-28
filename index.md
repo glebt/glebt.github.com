@@ -2,9 +2,9 @@
 title: Gleb Tulukin | Senior DevOps Engineer, Cloud & AI Infrastructure | ex-Apple, ex-Cisco
 description: Senior DevOps engineer building Kubernetes and GPU infrastructure for AI systems. Home lab, NVIDIA labs, and open-source work.
 ---
-Senior DevOps Engineer | Cloud & AI Infrastructure. 
+**Senior DevOps Engineer | Cloud & AI Infrastructure.**
 
-This is my Github portfolio page. I assume you copy/pasted the link from my resume or found one of my GitHub projects. This [my LinkedIn profile](https://linkedin.com/in/gleb-tulukin) for more info. 
+This is my Github portfolio page. I assume you copy/pasted the link from my resume or found one of my GitHub projects. This [my LinkedIn profile](https://linkedin.com/in/gleb-tulukin) for more info. Thanks for stopping by. 
 
 ## My current focus
 - AI infrastructure and agentic systems
@@ -15,7 +15,7 @@ This is my Github portfolio page. I assume you copy/pasted the link from my resu
 ## Selected Cloud and AI Infrastructure projects
 - **[ai-home-lab](https://github.com/glebt/ai-home-lab)** - Bare-metal Kubernetes home lab for AI/ML infrastructure experimentation, provisioned with Ansible and fully managed via GitOps.
 - **[NVIDIA Labs](https://github.com/glebt/nvidia_labs)** - Exploring the NVIDIA Accelerated Computing & AI Ecosystem: from CUDA to AI Agents to GPU monitoring. 
-- **[jev-bench](https://github.com/glebt/jev-bench)** - Local playground to evaluate the [System One JEV modelsß](https://typesafe.ai/blog/introducing-system-one-models-and-jev) from OpenRouter.
+- **[jev-bench](https://github.com/glebt/jev-bench)** - Local playground to evaluate the [System One JEV models](https://typesafe.ai/blog/introducing-system-one-models-and-jev) from OpenRouter.
 
 ## Application and programming projects
 - **[Daymark](https://github.com/glebt/daymark)** - the polyglot implementations with identical test suites, and the Python+Rust PyO3 hybrid.
