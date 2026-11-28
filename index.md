@@ -28,9 +28,9 @@ This is my Github portfolio page. I assume you copy/pasted the link from my resu
 Some earlier work, kept for the record, most of them are forks and no longer maintained. But they answer on questions like **what's your oldest repo** and **when did you start with Kubernetes and AWS**
 
 **GitOps, Terraform and AWS (2019)**
-- **[EKS Workshop](https://github.com/glebt/repo-name)** - A sample Kubernetes service used in the EKS Workshop CI/CD Pipeline module.
+- **[EKS Workshop](https://github.com/glebt/https://github.com/glebt/eks-workshop-sample-api-service-go)** - A sample Kubernetes service used in the EKS Workshop CI/CD Pipeline module.
 
-**Kubernetes (2017–2018)**
+**Kubernetes (2017–2018 onward)**
 - **[Kubernetes, the hard way, on AWS](https://github.com/glebt/kubernetes-the-hard-way-aws)** - This is a fork of awesome Kubernetes The Hard Way by Kelsey Hightower and is geared towards using it on AWS. 
 
 **Ruby on Rails (2008 onward)**
