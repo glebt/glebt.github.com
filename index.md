@@ -7,9 +7,9 @@ Senior DevOps Engineer | Cloud & AI Infrastructure.
 [My LinkedIn profile](https://linkedin.com/in/gleb-tulukin)
 
 ## Current focus
+- AI infrastructure and agentic systems
 - DevOps and DevSecOps
 - Kubernetes and cloud-native infrastructure
-- AI infrastructure and agentic systems
 - Python, Ruby, Go, and started with Rust (and like it a lot)
 
 ## Selected Cloud and AI Infrastructure projects
