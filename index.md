@@ -16,7 +16,7 @@ This is my Github portfolio page. I assume you copy/pasted the link from my resu
 ## Selected Cloud and AI Infrastructure projects
 - **[ai-home-lab](https://github.com/glebt/ai-home-lab)** - Bare-metal Kubernetes home lab for AI/ML infrastructure experimentation, provisioned with Ansible and fully managed via GitOps.
 - **[NVIDIA Labs](https://github.com/glebt/nvidia_labs)** - Exploring the NVIDIA Accelerated Computing & AI Ecosystem: from CUDA to AI Agents to GPU monitoring. 
-- **[jev-bench](https://github.com/glebt/jev-bench)** - Local playground to evaluate the [System One JEV models](https://typesafe.ai/blog/introducing-system-one-models-and-jev) from OpenRouter.
+- **[jev-bench](https://github.com/glebt/jev-bench)** - Local playground to evaluate the [System One JEV models](https://typesafe.ai/blog/introducing-system-one-models-and-jev).
 
 ## Application and programming projects
 - **[Daymark](https://github.com/glebt/daymark)** - the polyglot implementations with identical test suites, and the Python+Rust PyO3 hybrid.
