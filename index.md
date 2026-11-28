@@ -2,7 +2,8 @@
 title: Gleb Tulukin | Senior DevOps Engineer, Cloud & AI Infrastructure | ex-Apple, ex-Cisco
 description: Senior DevOps engineer building Kubernetes and GPU infrastructure for AI systems. Home lab, NVIDIA labs, and open-source work.
 ---
-**Senior DevOps Engineer | Cloud & AI Infrastructure.**
+
+**Senior DevOps Engineer, Cloud & AI Infrastructure**
 
 This is my Github portfolio page. I assume you copy/pasted the link from my resume or found one of my GitHub projects. This [my LinkedIn profile](https://linkedin.com/in/gleb-tulukin) for more info. Thanks for stopping by. 
 
