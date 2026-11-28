@@ -4,9 +4,9 @@ description: Senior DevOps engineer building Kubernetes and GPU infrastructure f
 ---
 Senior DevOps Engineer | Cloud & AI Infrastructure. 
 
-[My LinkedIn profile](https://linkedin.com/in/gleb-tulukin)
+This is my Github portfolio page. I assume you copy/pasted the link from my resume or found one of my GitHub projects. This [my LinkedIn profile](https://linkedin.com/in/gleb-tulukin) for more info. 
 
-## Current focus
+## My current focus
 - AI infrastructure and agentic systems
 - DevOps and DevSecOps
 - Kubernetes and cloud-native infrastructure
@@ -15,17 +15,17 @@ Senior DevOps Engineer | Cloud & AI Infrastructure.
 ## Selected Cloud and AI Infrastructure projects
 - **[ai-home-lab](https://github.com/glebt/ai-home-lab)** - Bare-metal Kubernetes home lab for AI/ML infrastructure experimentation, provisioned with Ansible and fully managed via GitOps.
 - **[NVIDIA Labs](https://github.com/glebt/nvidia_labs)** - Exploring the NVIDIA Accelerated Computing & AI Ecosystem: from CUDA to AI Agents to GPU monitoring. 
-- **[jev-bench](https://github.com/glebt/jev-bench)** - Local playground to evaluate the Jev models from OpenRouter.
+- **[jev-bench](https://github.com/glebt/jev-bench)** - Local playground to evaluate the [System One JEV modelsß](https://typesafe.ai/blog/introducing-system-one-models-and-jev) from OpenRouter.
 
 ## Application and programming projects
 - **[Daymark](https://github.com/glebt/daymark)** - the polyglot implementations with identical test suites, and the Python+Rust PyO3 hybrid.
 - **[Red Balloon](https://github.com/glebt/red-balloon)** - an AI-powered Python application for exploring and understanding large photo collections. It uses ExifTool to extract image metadata, FastAPI to serve a searchable photo gallery, and local LLMs to analyze images, generate descriptions, and enable natural-language search.
 
 ## Some weekend experiments
-- **[finviz-mcp-server](https://github.com/glebt/finviz-mcp-server)** - MCP server for FinViz API. 
+- **[finviz-mcp-server](https://github.com/glebt/finviz-mcp-server)** - MCP server for FinViz API, a fork with intent to customize to my preferences and possibly contribute. 
 
 ## Older projects
-Earlier work, kept for the record. Most of it is no longer maintained.
+Some earlier work, kept for the record, most of them are forks and no longer maintained. But they answer on questions like **what's your oldest repo** and **when did you start with Kubernetes and AWS**
 
 **GitOps, Terraform and AWS (2019)**
 - **[EKS Workshop](https://github.com/glebt/repo-name)** - A sample Kubernetes service used in the EKS Workshop CI/CD Pipeline module.
